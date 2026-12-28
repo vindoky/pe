@@ -1,251 +1,28 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
-"Senior LLM Engineer (Remote, Cusco)",Full-time,,1 - 2 Years,Perú,Advertising Services,2026-12-18,2027-03-27,"Blacksmith Agency Engineering Full time, your only job Remote (Latin America and South Africa)About The Role Blacksmith Agency is building AI into every part of how we work. As Senior LLM Engineer at Blacksmith, you own and ship our internal automation roadmap: production LLM and agent systems that real people on our team use every day. This is a builder role, not research. You will not train models. We hire engineers who have already shipped an LLM system to production and can walk us through it in detail: what it did, how it was built, what broke and what they changed. This is a full-time seat and it has to be your only job. What You Will Build Agents and workflows with tool use and function calling on Anthropic and Open AI, with a framework or plain APIs. Evals that prove a change made things better, and guardrails that stop a model taking a wrong or unsafe action. Integrations connecting Word Press, Figma, Google Workspace, Slack and our internal systems, including MCP servers. Internal tools that take measurable hours off delivery, sales operations and project management. What You Bring 2+ years building production software in Python or Type Script / Node. js. At least one LLM or agent system you built yourself that ran in production with real users. Hands-on tool use, evals and failure handling: validating model output, retries, human approval. REST APIs, webhooks and cloud deployment. Strong spoken English. You will talk through technical decisions on live calls with a US team. Not a fit if You freelance or contract for other clients and would keep them alongside this job. Your LLM work is demos, tutorials or chat prompting, or your focus is model training and research. How To Apply Apply in two minutes at the link, then take a short 6 minute Predictive Index assessment with the same email. Qualified applicants then do a recorded interview in English about systems they have shipped.",https://blacksmith.agency/careers,https://www.linkedin.com/company/blacksmith-agency,Blacksmith Agency,https://media.licdn.com/dms/image/v2/C560BAQHOt-B82sskLQ/company-logo_200_200/company-logo_200_200/0/1631330600833?e=2147483647&v=beta&t=-fcFdySzFHgVXiuKYFzwRBcjT08NMBZrsKT7egzCov4,Advertising Services,2011,Privately Held,https://blacksmith.agency,"Phoenix, AZ","Blacksmith Agency is a digital growth partner for companies that want predictable, measurable revenue from their website and marketing channels.
+Key Account Manager B2B (Industria & Minería),Full-time,"Bachiller en Ingeniería Industrial, Administración, Mecánica, Pesquera o carreras afines.
++4 años o más de experiencia en venta consultiva B2B de servicios o soluciones técnicas a empresas mineras, industriales, de energía, oil & gas o pesca.
+Experiencia en el manejo de cuentas corporativas y en licitaciones privadas o procesos de homologación.
+Manejo de CRM (de preferencia Salesforce) y Office a nivel intermedio.
+Inglés intermedio.
+Licencia de conducir con +2 años y disponibilidad para viajar.
+Habilidad de negociación, orientación a resultados y capacidad para construir relaciones de largo plazo con decisores técnicos y gerenciales.",Executive,"Callao, Callao, Peru",Administrative,2026-12-28,,"Prospectar y abrir cuentas nuevas en empresas industriales y mineras, priorizadas por potencial.
+Mapear en cada empresa objetivo las unidades operativas, los decisores técnicos, las áreas usuarias y compras.
+Diagnosticar las necesidades del cliente en cumplimiento, seguridad, gestión de contratistas y sostenibilidad, y convertirlas en propuestas de valor.
+Elaborar y sustentar propuestas técnico-comerciales junto con las áreas técnicas.
+Participar en licitaciones y concursos privados para ingresar a nuevas cuentas, con el equipo de licitaciones.
+Generar oportunidades junto con otras líneas de negocio de SGS que ya atienden a la empresa.
+Visitar a los prospectos en sus sedes y unidades operativas.
+Registrar leads, visitas y oportunidades en Salesforce desde el primer contacto.
 
-We help leadership teams replace fragmented marketing efforts with a disciplined, data driven system that supports real business growth.
+Bachiller en Ingeniería Industrial, Administración, Mecánica, Pesquera o carreras afines.
++4 años o más de experiencia en venta consultiva B2B de servicios o soluciones técnicas a empresas mineras, industriales, de energía, oil & gas o pesca.
+Experiencia en el manejo de cuentas corporativas y en licitaciones privadas o procesos de homologación.
+Manejo de CRM (de preferencia Salesforce) y Office a nivel intermedio.
+Inglés intermedio.
+Licencia de conducir con +2 años y disponibilidad para viajar.
+Habilidad de negociación, orientación a resultados y capacidad para construir relaciones de largo plazo con decisores técnicos y gerenciales.
 
-Our work sits at the intersection of:
-• Website strategy, design, and development
-• Search engine optimization built for long term compounding growth
-• Paid media tied directly to cost per acquisition and revenue
-• Analytics and reporting leadership can trust
-
-We are often brought in when:
-• A website redesign is overdue and revenue performance matters
-• SEO or PPC spend lacks accountability or clarity
-• Marketing data is inconsistent, incomplete, or unreliable
-• Internal teams need a strong external partner, not another vendor
-
-How we work:
-• Strategy before execution
-• Clear ownership and accountability
-• Fewer tools, cleaner data
-• Decisions driven by evidence, not opinions
-
-Who we work best with:
-• Teams focused on long term ROI over short term tactics
-
-Blacksmith Agency is intentionally selective.
-We are not built for churn, volume, or vanity metrics.
-
-If you are looking for:
-• A website that supports revenue, not just branding
-• Marketing channels that work together, not in silos
-• Clear answers to where growth is coming from and why
-
-That is the work we do.",https://pe.linkedin.com/jobs/view/senior-llm-engineer-remote-cusco-at-blacksmith-agency-4506651670,2027-03-27,"10.000,00 US$
- -
- 33.600,00 US$"
-Asesor de Ventas The box / Mall Plaza Trujillo,Full-time,Master's Degree,,"Trujillo, Departamento de la Libertad, Perú",Marketing & Communications,2026-12-17,2027-03-27,"¡Únete a THE BOX como Asesor(a) de Ventas! En THE BOXvivimos la pasión por las zapatillas, la moda urbana y la cultura streetwear. Buscamos personas con actitud, energía y pasión por las ventas que quieran crecer en el mundo retail y formar parte de un equipo que marca tendencia. Actualmente buscamos Asesores(as) de Ventas para nuestra sede de: Trujillo Si disfrutas el contacto con clientes, las ventas y quieres desarrollarte profesionalmente mientras ganas comisiones, esta oportunidad es para ti.¿Cuál será tu misión? Brindar una experiencia de compra excepcional, asesorando a nuestros clientes y contribuyendo al cumplimiento de los objetivos comerciales de tienda.¿Qué harás? Asesorar a los clientes y brindar una atención personalizada en tienda. Cumplir objetivos de ventas y generar comisiones por resultados. Mantener el orden, limpieza y correcta exhibición de productos. Apoyar en reposición, inventarios y control de stock. Participar activamente en las dinámicas y objetivos del equipo. Representar la identidad y cultura de THE BOX en cada experiencia de compra.¿Qué buscamos? Personas con actitud positiva, energía y orientación al cliente. Pasión por las ventas y el mundo retail. Proactividad y orientación a resultados. Disponibilidad para trabajar 48 horas semanales en horarios rotativos. Experiencia en ventas o retail. (Deseable)Interés por moda urbana, sneakers y tendencias. (Deseable)¿Qué te ofrecemos? 1230 + comisiones semanales Ingreso a planilla bajo Régimen General 40% de descuento en marcas propias: Dunkelvolk, DVK y Reef Oportunidades reales de crecimiento y línea de carrera Excelente clima laboral Trabajar rodeado(a) de moda, tendencias y cultura urbana En THE BOX buscamos personas con actitud, pasión por las ventas y ganas de crecer.¡Postula y sé parte de una marca que vive la cultura streetwear!",,https://pe.linkedin.com/company/theboxperu,THE BOX,https://media.licdn.com/dms/image/v2/D4E0BAQEpQJdUTFbn7Q/company-logo_200_200/company-logo_200_200/0/1719523046737/oym_brands_logo?e=2147483647&v=beta&t=JpTRk_02iH5_Ulfn_iQ_EAdl9Vxh-jcdaxKaQYdXgq0,,,,https://thebox.com.pe,,"Somos una tienda multimarca de calzado, ropa, accesorios enfocada en una comunidad conectada con estilo, moda, música y arte.",https://pe.linkedin.com/jobs/view/asesor-de-ventas-the-box-mall-plaza-trujillo-at-the-box-4506362040,2027-03-27,
-Ejecutivo Comercial B2B,Full-time,Master's Degree,,"Lince, Perú",Administration & Operations,2026-12-18,2027-03-27,"🚀 ¡Únete a SENTICORP como Ejecutivo de Ventas Corporativas! Apto para personas con discapacidad En SENTICORP, empresa con más de 13 años de experiencia en gestión comercial y presencia internacional, somos socios estratégicos de Experian Perú, líder global en soluciones analíticas, información crediticia y prevención de fraude. Actualmente buscamos profesionales con vocación comercial para integrarse a nuestro equipo. Beneficios✅ Ingreso a planilla.✅ Sueldo fijo desde S/ 1, 500.✅ Atractivo esquema de comisiones de hasta 350%sobre ventas.✅ Modalidad 100% remota.✅ Horario de lunes a viernes de 9: 00 a. m. a 6: 00 p. m.✅ Oportunidades de crecimiento y ascenso mediante evaluación trimestral.✅ Excelente clima laboral y capacitación continua. Requisitos✔ Experiencia en prospección y venta de servicios o productos intangibles.✔ Perfil activo en Linked In.✔ Conocimientos básicos de Microsoft Office.✔ Habilidades de comunicación, negociación y orientación a resultados.✔ Contar con laptop o PC, teléfono, cámara web y conexión estable a internet.✔ Actitud proactiva, compromiso y motivación para alcanzar metas comerciales. Funciones📌 Generar y desarrollar oportunidades de negocio con clientes potenciales.📌 Agendar y realizar reuniones comerciales virtuales.📌 Cumplir con los objetivos de ventas mensuales.📌 Realizar seguimiento y gestión de cartera de clientes.📌 Elaborar reportes diarios de avance comercial.📌 Mantener una excelente experiencia de atención durante todo el proceso de venta. Datos del puesto Cargo: Ejecutivo de Ventas CorporativasÁrea: Comercial Modalidad: Home Office (100% remoto)Inclusión y diversidad En SENTICORPpromovemos la igualdad de oportunidades. Invitamos a postular a todas las personas calificadas, incluyendo personas con discapacidad, valorando el talento, la actitud y el compromiso por encima de cualquier condición.¡Postula hoy y desarrolla tu carrera comercial junto a nosotros!🚀.",,https://pe.linkedin.com/company/senticorp,Senticorp,https://media.licdn.com/dms/image/v2/D4E0BAQE3BwDCNIJY8A/company-logo_200_200/company-logo_200_200/0/1691769175598/senticorp_logo?e=2147483647&v=beta&t=fSYD6tK-Z9rJNiTT13A-NbL0YZ1QL1NrcL5nG2uTrwM,,,,,,"Socio Comercial Estratégico de Experian Perú, líder global en Datos, Analítica y principal buró de crédito en el país. Ofrecemos soluciones integrales para la gestión de riesgos a través de Sentinel Sabio, nuestra avanzada plataforma que impulsa el desarrollo financiero de nuestros socios comerciales. Aquí están las características clave que promueven un crecimiento sólido en sus carteras:
-• Evaluación de Crédito basada en datos de hasta 24 meses atrás.
-• Score Crediticio predictivo para anticipar el comportamiento futuro de los clientes.
-• Plataforma de Reporte de Morosidad sin restricciones.
-• Herramientas de Cobranza eficaces mediante emails, PDFs y mensajes SMS, respaldados por nuestra experiencia.
-Nuestros clientes también disfrutan de opciones personalizadas.
-Para acceder a más detalles, haz click en el botón de más información.",https://pe.linkedin.com/jobs/view/ejecutivo-comercial-b2b-at-senticorp-4505947242,2027-03-27,"73.587,00 PEN
- -
- 122.645,00 PEN"
-Agente de ventas Intangibles Remoto,Full-time,Master's Degree,,"Lince, Perú",Administration & Operations,2026-11-20,2027-03-27,"Apto para personas con discapacidad Somos SENTICORP, una empresa con 13 años en el mercado con experiencia internacional en gestión comercial, socios de Experian Perú, líder global en soluciones analíticas e información de riesgos crediticios y fraude. Nos encontramos en búsqueda de agentes comerciales. Beneficios: Ingreso a planilla. Salario desde S/ 1500 + Comisiones de Ventas del 350%. Trabajo 100% remoto (De lunes a viernes de 9: 00 AM a 6: 00 PM). Ascensos comerciales por evaluación trimestral. Excelente clima laboral. Requisitos para el puesto laboral: Contar con un perfil activo en Linked In. Contar con experiencia en prospección y ventas de productos intangibles o servicios. Conocimiento básico de Office. Dotes para una comunicación asertiva. Contar con herramientas de trabajo como: Laptop / PC, teléfono, cámara y buena conexión a internet. Motivación y actitud positiva. Información del puesto laboral: Nombre del cargo: Agente comercial corporativo.Área de trabajo: Comercial (Home Office)Funciones: Realizar agendamientos y ejecuciones de citas virtuales Cumplir con la cuota de ventas mensual. Reportar avances diarios al supervisor. Seguimiento al cliente durante el proceso de ventas. En Senticorp TODOS SON BIENVENIDOS, sin importar si posees alguna discapacidad o habilidad especial, siéntete libre de postular y dar lo mejor de tí en el area comercial!!!!",,https://pe.linkedin.com/company/senticorp,Senticorp,https://media.licdn.com/dms/image/v2/D4E0BAQE3BwDCNIJY8A/company-logo_200_200/company-logo_200_200/0/1691769175598/senticorp_logo?e=2147483647&v=beta&t=fSYD6tK-Z9rJNiTT13A-NbL0YZ1QL1NrcL5nG2uTrwM,,,,,,"Socio Comercial Estratégico de Experian Perú, líder global en Datos, Analítica y principal buró de crédito en el país. Ofrecemos soluciones integrales para la gestión de riesgos a través de Sentinel Sabio, nuestra avanzada plataforma que impulsa el desarrollo financiero de nuestros socios comerciales. Aquí están las características clave que promueven un crecimiento sólido en sus carteras:
-• Evaluación de Crédito basada en datos de hasta 24 meses atrás.
-• Score Crediticio predictivo para anticipar el comportamiento futuro de los clientes.
-• Plataforma de Reporte de Morosidad sin restricciones.
-• Herramientas de Cobranza eficaces mediante emails, PDFs y mensajes SMS, respaldados por nuestra experiencia.
-Nuestros clientes también disfrutan de opciones personalizadas.
-Para acceder a más detalles, haz click en el botón de más información.",https://pe.linkedin.com/jobs/view/agente-de-ventas-intangibles-remoto-at-senticorp-4505944444,2027-03-27,
-Chofer Licencia de Conducir A1,Full-time,Master's Degree,,"Lurín, Perú",Medical Practices,2026-12-23,2027-03-27,"Empresa especializada en proveer e innovar soluciones para empresas e instituciones, mediante la aplicación de las últimas tecnologías para el manejo de la información, se encuentra en la búsqueda del mejor talento para asumir el cargo de: Chofer Mensajero Requisitos Del Puesto Experiencia mínima 1 año en cargos similares como Chofer/conductor (Contar con certificado). Secundaria completa. Licencia de Conducir vigente A 1. Conocimiento de rutas a nivel Lima Metropolitana. Vivir en zonas aledañas a Villa el Salvador o Pachacamac. Horario De Trabajo Lunes a Viernes (Turnos AM y PM Rotativos semanales dentro del rango de 6 am a 11 pm)Funciones y Responsabilidades Conducir y trasladar o gestionar los documentos en diferentes clientes y/o proveedores y viceversa. Presentar al final del día todos los documentos, paquetes, cartas, cobranzas y/o demás al encargado de mensajería, reportando en cada caso el estado de cada solicitud. Cumplir a cabalidad el Reglamento de tránsito vigente. Mantener limpio y en las mejores condiciones posibles el vehículo asignado. Y otras funciones que la empresa le asigne. Te Ofrecemos Sueldo acorde al mercado. Tarjeta de alimentos S/250. Bono de movilidad S/50. Pago de horas extras al 25% y 35%. Ingreso a planilla COMPLETA desde el 1 er día con todos los beneficios sociales y corporativos. DIA LIBRE por cumpleaños. CTS, Gratificación, Utilidades al 100%. Adelanto de QUINCENA. Estabilidad laboral.",,https://www.linkedin.com/company/luba-p-rosen,LUBA P ROSEN,https://static.licdn.com/aero-v1/sc/h/cs8pjfgyw96g44ln9r7tct85f,Medical Practices,,,,"Needham, Massachusetts",118 PINE GROVE ST,https://pe.linkedin.com/jobs/view/chofer-licencia-de-conducir-a1-at-luba-p-rosen-4505949183,2027-03-27,
-Chofer Moyobamba,Full-time,Master's Degree,,"Moyobamba, San Martín, Perú",Retail,2026-12-03,2027-03-27,"En El Grupo Credivargas Con Más De 59 Años En El Mercado, Nos Encontramos En La Búsqueda Del Mejor Talento Para Unas De Las Empresas Que La Conforman REPRESENTACIONES VARGAS S. A., La Cual Se Encuentra Ubicada En La Ciudad De Moyobamba. A Continuación Detallaremos Las Principales Funciones Chofer Repartidor Requisitos Estudios técnicos en carreras afines. Experiencia minima de 2 años realizando labores como chofer repartidor. Licencia de conducir categoría B-IIc Funciones Recibir la documentación de los productos vendidos para ser entregados en el domicilio del cliente. Proceder a bajar los productos del almacén, registrando en forma manual la serie del producto en los comprobantes de pago (Clientes). Proceder a entregar la documentación para su verificación y emisión de nota de salida, guía de remisión en el área de despacho. Recepción de toda la documentación del producto a ser entregado en el domicilio del cliente. Procede a organizar el ruteo, teniendo en cuenta la distancia y el tiempo y la antigüedad de la venta. Revisar diariamente el estado físico y de funcionamiento del vehículo antes de iniciar su jornada laboral (revisión de llantas, frenos, agua de radiador, nivel de aceite y entre otras partes del vehículo). Otras funciones encomendadas por el jefe inmediato. Beneficios Pertenecer a una empresa lìder a nivel Oriente del Perù. Beneficios de ley. Grato ambiente laboral.",,https://www.linkedin.com/company/grupocredivargas,GRUPO CREDIVARGAS,https://media.licdn.com/dms/image/v2/D4D0BAQHhfTXyETs0Yg/company-logo_200_200/B4DZ2Yu2cpGQAM-/0/1776383912965/grupo_vargas_logo?e=2147483647&v=beta&t=DJsWcs3OqZ7rIfifnWA5SEW5jf7U43M7MAMomrQ89Og,Retail,1966,Privately Held,,,"Rumbo a los 60 años de trayectoria en el mercado peruano, Grupo Credivargas se ha consolidado como líder en el sector retail. 
-Especializados en la venta de vehículos Honda, electrodomésticos y productos para el hogar, ofrecemos a nuestros clientes una amplia gama de soluciones de alta calidad.
-Contamos con más de 29 locales estratégicamente ubicados en Lima y en la selva del Perú, asegurando una cobertura eficiente y un servicio de excelencia en todas nuestras operaciones. 
-Nuestro compromiso con la innovación y la satisfacción del cliente nos distingue como una empresa de confianza y referencia en el mercado.",https://pe.linkedin.com/jobs/view/chofer-moyobamba-at-grupo-credivargas-4506319765,2027-03-27,
-"Barman de Tiempo Completo en Turno Cierre, Restaurante Mediterráneo: Avenida El Polo",Full-time,,,"Santiago de Surco, Perú",Non-Profit & Social Work,2026-12-17,2027-03-27,"En CORPORACIÓN E. WONG, nos encontramos en búsqueda de personal para las vacantes de BARMAN y BARWOMAN de TIEMPO COMPLETO en TURNO CIERRE para nuestro RESTAURANTE MEDITERRÁNEO que está ubicado en la AVENIDA EL POLO (Santiago de Surco). Horario DETALLES DEL TRABAJO: Domingos a Jueves de 2: 00 pm a 10: 45 pm; y Viernes y Sábados de 3: 00 pm a 11: 45 pm. 1 día de descanso rotativo entre lunes a jueves. Tareas a Realizar Ordenar y Limpiar los utensilios (cristalería, macerados, equipos) y el área de trabajo. Contar y Clasificar los insumos. Preparar aguas frescas (Chicha, Limonada, Maracuyá entre otros). Preparar los cocteles de la carta siguiendo los procedimientos y estándares. Cumplir con las normas de buenas prácticas de manipulación de alimentos e inocuidad. Requisitos Experiencia de 6 meses en puestos o realizando tareas similares (Deseable). Estudios técnicos conclusos o pausados sobre bar y coctelería (Deseable). Disponibilidad para trabajar en el Centro Comercial El Polo (Santiago de Surco) y en el turno señalado durante la semana. Brindamos Ingreso a planilla completa (ESSALUD, CTS, Gratificaciones, Vacaciones, Asignación Familiar -por si tuvieras hijos-) desde el primer día entre otros beneficios.",,https://pe.linkedin.com/company/corporacionewong,Corporación E. Wong,https://media.licdn.com/dms/image/v2/D4E0BAQEIOthVKWiL7w/company-logo_200_200/B4EZa2pwZuHIAM-/0/1746821122349/corporacionewong_logo?e=2147483647&v=beta&t=P2KrQau7zVUF2dXxfSz52jLnJJtT-WDmt-LKaIhED1M,,,,,,"El éxito se basa en un trabajo en conjunto, amando lo que hacemos. Con un firme optimismo, siempre traeremos buenos frutos.",https://pe.linkedin.com/jobs/view/barman-de-tiempo-completo-en-turno-cierre-restaurante-mediterr%C3%A1neo-avenida-el-polo-at-corporaci%C3%B3n-e-wong-4505191841,2027-03-27,
-"LLM Applications Engineer (Remote, Arequipa)",Full-time,,1 - 2 Years,Perú,Advertising Services,2026-12-25,2027-03-27,"Blacksmith Agency Engineering Full time, your only job Remote (Latin America and South Africa)About The Role Blacksmith Agency is building AI into every part of how we work. As LLM Applications Engineer at Blacksmith, you own and ship our internal automation roadmap: production LLM and agent systems that real people on our team use every day. This is a builder role, not research. You will not train models. We hire engineers who have already shipped an LLM system to production and can walk us through it in detail: what it did, how it was built, what broke and what they changed. This is a full-time seat and it has to be your only job. What You Will Build Agents and workflows with tool use and function calling on Anthropic and Open AI, with a framework or plain APIs. Evals that prove a change made things better, and guardrails that stop a model taking a wrong or unsafe action. Integrations connecting Word Press, Figma, Google Workspace, Slack and our internal systems, including MCP servers. Internal tools that take measurable hours off delivery, sales operations and project management. What You Bring 2+ years building production software in Python or Type Script / Node. js. At least one LLM or agent system you built yourself that ran in production with real users. Hands-on tool use, evals and failure handling: validating model output, retries, human approval. REST APIs, webhooks and cloud deployment. Strong spoken English. You will talk through technical decisions on live calls with a US team. Not a fit if You freelance or contract for other clients and would keep them alongside this job. Your LLM work is demos, tutorials or chat prompting, or your focus is model training and research. How To Apply Apply in two minutes at the link, then take a short 6 minute Predictive Index assessment with the same email. Qualified applicants then do a recorded interview in English about systems they have shipped.",https://blacksmith.agency/careers,https://www.linkedin.com/company/blacksmith-agency,Blacksmith Agency,https://media.licdn.com/dms/image/v2/C560BAQHOt-B82sskLQ/company-logo_200_200/company-logo_200_200/0/1631330600833?e=2147483647&v=beta&t=-fcFdySzFHgVXiuKYFzwRBcjT08NMBZrsKT7egzCov4,Advertising Services,2011,Privately Held,https://blacksmith.agency,"Phoenix, AZ","Blacksmith Agency is a digital growth partner for companies that want predictable, measurable revenue from their website and marketing channels.
-
-We help leadership teams replace fragmented marketing efforts with a disciplined, data driven system that supports real business growth.
-
-Our work sits at the intersection of:
-• Website strategy, design, and development
-• Search engine optimization built for long term compounding growth
-• Paid media tied directly to cost per acquisition and revenue
-• Analytics and reporting leadership can trust
-
-We are often brought in when:
-• A website redesign is overdue and revenue performance matters
-• SEO or PPC spend lacks accountability or clarity
-• Marketing data is inconsistent, incomplete, or unreliable
-• Internal teams need a strong external partner, not another vendor
-
-How we work:
-• Strategy before execution
-• Clear ownership and accountability
-• Fewer tools, cleaner data
-• Decisions driven by evidence, not opinions
-
-Who we work best with:
-• Teams focused on long term ROI over short term tactics
-
-Blacksmith Agency is intentionally selective.
-We are not built for churn, volume, or vanity metrics.
-
-If you are looking for:
-• A website that supports revenue, not just branding
-• Marketing channels that work together, not in silos
-• Clear answers to where growth is coming from and why
-
-That is the work we do.",https://pe.linkedin.com/jobs/view/llm-applications-engineer-remote-arequipa-at-blacksmith-agency-4506647951,2027-03-27,
-"Applied AI Engineer (Remote, Chiclayo)",Full-time,,1 - 2 Years,Perú,Advertising Services,2026-12-27,2027-03-27,"Blacksmith Agency Engineering Full time, your only job Remote (Latin America and South Africa)About The Role Blacksmith Agency is building AI into every part of how we work. As Applied AI Engineer at Blacksmith, you own and ship our internal automation roadmap: production LLM and agent systems that real people on our team use every day. This is a builder role, not research. You will not train models. We hire engineers who have already shipped an LLM system to production and can walk us through it in detail: what it did, how it was built, what broke and what they changed. This is a full-time seat and it has to be your only job. What You Will Build Agents and workflows with tool use and function calling on Anthropic and Open AI, with a framework or plain APIs. Evals that prove a change made things better, and guardrails that stop a model taking a wrong or unsafe action. Integrations connecting Word Press, Figma, Google Workspace, Slack and our internal systems, including MCP servers. Internal tools that take measurable hours off delivery, sales operations and project management. What You Bring 2+ years building production software in Python or Type Script / Node. js. At least one LLM or agent system you built yourself that ran in production with real users. Hands-on tool use, evals and failure handling: validating model output, retries, human approval. REST APIs, webhooks and cloud deployment. Strong spoken English. You will talk through technical decisions on live calls with a US team. Not a fit if You freelance or contract for other clients and would keep them alongside this job. Your LLM work is demos, tutorials or chat prompting, or your focus is model training and research. How To Apply Apply in two minutes at the link, then take a short 6 minute Predictive Index assessment with the same email. Qualified applicants then do a recorded interview in English about systems they have shipped.",https://blacksmith.agency/careers,https://www.linkedin.com/company/blacksmith-agency,Blacksmith Agency,https://media.licdn.com/dms/image/v2/C560BAQHOt-B82sskLQ/company-logo_200_200/company-logo_200_200/0/1631330600833?e=2147483647&v=beta&t=-fcFdySzFHgVXiuKYFzwRBcjT08NMBZrsKT7egzCov4,Advertising Services,2011,Privately Held,https://blacksmith.agency,"Phoenix, AZ","Blacksmith Agency is a digital growth partner for companies that want predictable, measurable revenue from their website and marketing channels.
-
-We help leadership teams replace fragmented marketing efforts with a disciplined, data driven system that supports real business growth.
-
-Our work sits at the intersection of:
-• Website strategy, design, and development
-• Search engine optimization built for long term compounding growth
-• Paid media tied directly to cost per acquisition and revenue
-• Analytics and reporting leadership can trust
-
-We are often brought in when:
-• A website redesign is overdue and revenue performance matters
-• SEO or PPC spend lacks accountability or clarity
-• Marketing data is inconsistent, incomplete, or unreliable
-• Internal teams need a strong external partner, not another vendor
-
-How we work:
-• Strategy before execution
-• Clear ownership and accountability
-• Fewer tools, cleaner data
-• Decisions driven by evidence, not opinions
-
-Who we work best with:
-• Teams focused on long term ROI over short term tactics
-
-Blacksmith Agency is intentionally selective.
-We are not built for churn, volume, or vanity metrics.
-
-If you are looking for:
-• A website that supports revenue, not just branding
-• Marketing channels that work together, not in silos
-• Clear answers to where growth is coming from and why
-
-That is the work we do.",https://pe.linkedin.com/jobs/view/applied-ai-engineer-remote-chiclayo-at-blacksmith-agency-4506654376,2027-03-27,"10.000,00 US$
- -
- 33.600,00 US$"
-"AI Engineer (Remote, Huancayo)",Full-time,,1 - 2 Years,Perú,Advertising Services,2026-12-25,2027-03-27,"Blacksmith Agency Engineering Full time, your only job Remote (Latin America and South Africa)About The Role Blacksmith Agency is building AI into every part of how we work. As AI Engineer at Blacksmith, you own and ship our internal automation roadmap: production LLM and agent systems that real people on our team use every day. This is a builder role, not research. You will not train models. We hire engineers who have already shipped an LLM system to production and can walk us through it in detail: what it did, how it was built, what broke and what they changed. This is a full-time seat and it has to be your only job. What You Will Build Agents and workflows with tool use and function calling on Anthropic and Open AI, with a framework or plain APIs. Evals that prove a change made things better, and guardrails that stop a model taking a wrong or unsafe action. Integrations connecting Word Press, Figma, Google Workspace, Slack and our internal systems, including MCP servers. Internal tools that take measurable hours off delivery, sales operations and project management. What You Bring 2+ years building production software in Python or Type Script / Node. js. At least one LLM or agent system you built yourself that ran in production with real users. Hands-on tool use, evals and failure handling: validating model output, retries, human approval. REST APIs, webhooks and cloud deployment. Strong spoken English. You will talk through technical decisions on live calls with a US team. Not a fit if You freelance or contract for other clients and would keep them alongside this job. Your LLM work is demos, tutorials or chat prompting, or your focus is model training and research. How To Apply Apply in two minutes at the link, then take a short 6 minute Predictive Index assessment with the same email. Qualified applicants then do a recorded interview in English about systems they have shipped.",https://blacksmith.agency/careers,https://www.linkedin.com/company/blacksmith-agency,Blacksmith Agency,https://media.licdn.com/dms/image/v2/C560BAQHOt-B82sskLQ/company-logo_200_200/company-logo_200_200/0/1631330600833?e=2147483647&v=beta&t=-fcFdySzFHgVXiuKYFzwRBcjT08NMBZrsKT7egzCov4,Advertising Services,2011,Privately Held,https://blacksmith.agency,"Phoenix, AZ","Blacksmith Agency is a digital growth partner for companies that want predictable, measurable revenue from their website and marketing channels.
-
-We help leadership teams replace fragmented marketing efforts with a disciplined, data driven system that supports real business growth.
-
-Our work sits at the intersection of:
-• Website strategy, design, and development
-• Search engine optimization built for long term compounding growth
-• Paid media tied directly to cost per acquisition and revenue
-• Analytics and reporting leadership can trust
-
-We are often brought in when:
-• A website redesign is overdue and revenue performance matters
-• SEO or PPC spend lacks accountability or clarity
-• Marketing data is inconsistent, incomplete, or unreliable
-• Internal teams need a strong external partner, not another vendor
-
-How we work:
-• Strategy before execution
-• Clear ownership and accountability
-• Fewer tools, cleaner data
-• Decisions driven by evidence, not opinions
-
-Who we work best with:
-• Teams focused on long term ROI over short term tactics
-
-Blacksmith Agency is intentionally selective.
-We are not built for churn, volume, or vanity metrics.
-
-If you are looking for:
-• A website that supports revenue, not just branding
-• Marketing channels that work together, not in silos
-• Clear answers to where growth is coming from and why
-
-That is the work we do.",https://pe.linkedin.com/jobs/view/ai-engineer-remote-huancayo-at-blacksmith-agency-4506667099,2027-03-27,
-"Paid Media Project Manager (Remote, Huancayo)",Full-time,,3 - 5 Years,Perú,Advertising Services,2026-12-25,2027-03-27,"Blacksmith Agency Marketing Project Management Full time Remote (Latin America or South Africa)About The Role Blacksmith Agency runs PPC, SEO and paid media programs for clients across the US. As Paid Media Project Manager at Blacksmith, you own delivery of that marketing work: campaign launches, SEO roadmaps, reporting and the client relationship around them. You keep projects on time and on budget, keep clients informed, and keep internal teams unblocked and moving. This is a delivery seat for a strong communicator who stays organized and drives work to the finish. What You Will Own Own project plans, timelines and budgets from kickoff to delivery. Coordinate PPC and SEO strategists, writers and designers to hit milestones. Run client communication, status updates and expectation setting. Track scope, flag risk early, and drive tasks to completion. What You Bring 3+ years managing marketing projects or accounts, ideally in a digital agency. Hands-on familiarity with PPC (Google Ads, Meta Ads) or SEO programs. Excellent written and verbal English communication. Comfort with PM tooling (Click Up, Asana, Jira or similar). Calm under tight deadlines. How To Apply Apply in two minutes at the link. Your application is reviewed once you finish a short 6 minute Predictive Index assessment, so use the same email throughout.",https://blacksmith.agency/careers,https://www.linkedin.com/company/blacksmith-agency,Blacksmith Agency,https://media.licdn.com/dms/image/v2/C560BAQHOt-B82sskLQ/company-logo_200_200/company-logo_200_200/0/1631330600833?e=2147483647&v=beta&t=-fcFdySzFHgVXiuKYFzwRBcjT08NMBZrsKT7egzCov4,Advertising Services,2011,Privately Held,https://blacksmith.agency,"Phoenix, AZ","Blacksmith Agency is a digital growth partner for companies that want predictable, measurable revenue from their website and marketing channels.
-
-We help leadership teams replace fragmented marketing efforts with a disciplined, data driven system that supports real business growth.
-
-Our work sits at the intersection of:
-• Website strategy, design, and development
-• Search engine optimization built for long term compounding growth
-• Paid media tied directly to cost per acquisition and revenue
-• Analytics and reporting leadership can trust
-
-We are often brought in when:
-• A website redesign is overdue and revenue performance matters
-• SEO or PPC spend lacks accountability or clarity
-• Marketing data is inconsistent, incomplete, or unreliable
-• Internal teams need a strong external partner, not another vendor
-
-How we work:
-• Strategy before execution
-• Clear ownership and accountability
-• Fewer tools, cleaner data
-• Decisions driven by evidence, not opinions
-
-Who we work best with:
-• Teams focused on long term ROI over short term tactics
-
-Blacksmith Agency is intentionally selective.
-We are not built for churn, volume, or vanity metrics.
-
-If you are looking for:
-• A website that supports revenue, not just branding
-• Marketing channels that work together, not in silos
-• Clear answers to where growth is coming from and why
-
-That is the work we do.",https://pe.linkedin.com/jobs/view/paid-media-project-manager-remote-huancayo-at-blacksmith-agency-4506659271,2027-03-27,
-"Digital Marketing Project Manager (Remote, Huancayo)",Full-time,,3 - 5 Years,Perú,Advertising Services,2026-12-18,2027-03-27,"Blacksmith Agency Marketing Project Management Full time Remote (Latin America or South Africa)About The Role Blacksmith Agency runs PPC, SEO and paid media programs for clients across the US. As Digital Marketing Project Manager at Blacksmith, you own delivery of that marketing work: campaign launches, SEO roadmaps, reporting and the client relationship around them. You keep projects on time and on budget, keep clients informed, and keep internal teams unblocked and moving. This is a delivery seat for a strong communicator who stays organized and drives work to the finish. What You Will Own Own project plans, timelines and budgets from kickoff to delivery. Coordinate PPC and SEO strategists, writers and designers to hit milestones. Run client communication, status updates and expectation setting. Track scope, flag risk early, and drive tasks to completion. What You Bring 3+ years managing marketing projects or accounts, ideally in a digital agency. Hands-on familiarity with PPC (Google Ads, Meta Ads) or SEO programs. Excellent written and verbal English communication. Comfort with PM tooling (Click Up, Asana, Jira or similar). Calm under tight deadlines. How To Apply Apply in two minutes at the link. Your application is reviewed once you finish a short 6 minute Predictive Index assessment, so use the same email throughout.",https://blacksmith.agency/careers,https://www.linkedin.com/company/blacksmith-agency,Blacksmith Agency,https://media.licdn.com/dms/image/v2/C560BAQHOt-B82sskLQ/company-logo_200_200/company-logo_200_200/0/1631330600833?e=2147483647&v=beta&t=-fcFdySzFHgVXiuKYFzwRBcjT08NMBZrsKT7egzCov4,Advertising Services,2011,Privately Held,https://blacksmith.agency,"Phoenix, AZ","Blacksmith Agency is a digital growth partner for companies that want predictable, measurable revenue from their website and marketing channels.
-
-We help leadership teams replace fragmented marketing efforts with a disciplined, data driven system that supports real business growth.
-
-Our work sits at the intersection of:
-• Website strategy, design, and development
-• Search engine optimization built for long term compounding growth
-• Paid media tied directly to cost per acquisition and revenue
-• Analytics and reporting leadership can trust
-
-We are often brought in when:
-• A website redesign is overdue and revenue performance matters
-• SEO or PPC spend lacks accountability or clarity
-• Marketing data is inconsistent, incomplete, or unreliable
-• Internal teams need a strong external partner, not another vendor
-
-How we work:
-• Strategy before execution
-• Clear ownership and accountability
-• Fewer tools, cleaner data
-• Decisions driven by evidence, not opinions
-
-Who we work best with:
-• Teams focused on long term ROI over short term tactics
-
-Blacksmith Agency is intentionally selective.
-We are not built for churn, volume, or vanity metrics.
-
-If you are looking for:
-• A website that supports revenue, not just branding
-• Marketing channels that work together, not in silos
-• Clear answers to where growth is coming from and why
-
-That is the work we do.",https://pe.linkedin.com/jobs/view/digital-marketing-project-manager-remote-huancayo-at-blacksmith-agency-4506666131,2027-03-27,"80.000,00 US$
- -
- 90.000,00 US$"
-Senior Business Continuity Specialist - Remote Work | REF313345,Full-time,,3 - 5 Years,Perú,IT Services and IT Consulting,2026-12-22,2027-03-27,"At Baires Dev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4, 000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, setting you on a path to exceptional career development and success. Senior Business Continuity Specialist at Baires Dev In this role, you'll lead the business continuity program, defining the BC/DR governance model and setting recovery objectives with business leaders. You'll run crisis management exercises, coordinate the response during real disruptions, and report continuity posture to leadership and auditors. This is your opportunity to set how the organization prepares for disruption. What You'll Do Lead the business continuity program across the organization. Define the BC/DR governance model. Set recovery objectives with business leaders. Run crisis management exercises. Coordinate the response during real disruptions. Report continuity posture to leadership and auditors. Drive the improvements that come out of tests and incidents. What We Are Looking For 5+ years of experience leading BC/DR programs. Background in program governance and executive reporting. Experience in crisis management and incident coordination. Familiarity with ISO 22301 audits and compliance. Certification such as CBCP or MBCI. Advanced proficiency in English. How we do make your work (and your life) easier: 100% remote work (from anywhere). Excellent compensation in USD or your local currency if preferred Hardware and software setup for you to work from home. Flexible hours: create your own schedule. Paid parental leaves, vacations, and national holidays. Innovative and multicultural work environment: collaborate and learn from the global Top 1% of talent. Supportive environment with mentorship, promotions, skill development, and diverse growth opportunities. Join a global team where your unique talents can truly thrive and make a significant impact! Apply now!",https://www.bairesdev.com/careers,https://www.linkedin.com/company/bairesdev,BairesDev,https://media.licdn.com/dms/image/v2/D4E0BAQGNvQASzrdL_w/company-logo_200_200/company-logo_200_200/0/1687874736484/bairesdev_logo?e=2147483647&v=beta&t=1x4m_AFUqlUMZRbye1rU_IE4xDg5VLZsJ8HB0tg4Svk,IT Services and IT Consulting,2009,Privately Held,https://www.bairesdev.com/,"San Francisco, California","BairesDev is your expert partner, working alongside you to build high-quality software — AI for the speed, top 1% engineers for the precision.
-
-We mean ""top 1%"" literally: we receive more than 2 million applications a year and hire fewer than 1% of them. That is the standard every engineer on your team has met — 4,000+ senior engineers across the Americas and the Caribbean, in 50 countries, working in your time zone.
-
-Since 2009 we've completed 1,200+ projects for 500+ clients — from disruptive startups to Fortune Global 500 brands including Google, Johnson & Johnson, and Rolls-Royce.
-
-Bring us into your stack and your standards, and our engineers extend your team. Engage us for the full project, and we deliver end to end — including the AI systems themselves: agents, assistants, and data platforms running in production. And if you're still defining what an AI-native development lifecycle should look like, we have a program designed to guide it.
-
-Bootstrapped since 2009, profitable since day one, and studied at Harvard Business School. Let's discuss what you're building →",https://pe.linkedin.com/jobs/view/senior-business-continuity-specialist-remote-work-ref%23313345-at-bairesdev-4505488822,2027-03-27,
-Supervisor(a) de Restaurante,Full-time,Master's Degree,,"Santiago de Surco, Perú",Hospitality & Tourism,2026-08-07,2027-03-27,"En Gladcon Group, somos un grupo corporativo peruano líder en el sector de juego y entretenimiento, con más de 30 años de experiencia y más de 24 salas tragamonedas y casinos distribuidos en más de 11 provincias del país. No solo estamos contratando para un puesto; estamos buscando a alguien que quiera ser parte de nuestra historia de éxito. Nos encontramos en busqueda de un Supervisor(a) para el restaurante de Casino Mambos.¿Qué harás en este puesto? Planificar la operación diaria del restaurante de acuerdo con la programación del servicio, cantidad de almuerzos y los recursos disponibles, para asegurar una atención oportuna y eficiente. Elaborar reportes diarios de ventas, cantidad de platos vendidos por tipo de producto para proporcionar información confiable que facilite la toma de decisiones. Coordinar con el Chef la producción de los platos para que no haya demora en la atención del servicio. Capacitar y orientar al personal de servicio en estandares de atención, protocolos, inocuidad alimentaria y procedimientos operativos, para fortalecer las competencias y mejorar la calidad del servicio. Gestionar las consultas, solicitudes, sugerencias y reclamos de los cliente de acuerdo con los protocolos de atención, para brindar soluciones oportunas y fortalecer la satisfacción del cliente. Controlar el uso adecuado del menaje, mobiliario, equipos y materiales del restaurante para preservar los recursos de la empresa.¿Qué buscamos en ti? Experiencia mínima 2 años en atención al cliente y supervisión en operaciones similares Estudios en administracion hotelera o carreras afines Disponibilidad horario: De lunes a Sabado, de 10 am a 6: 45 pm Disponiblidad de trabajar en Santiago de Surco, Casino Mambos. (referencia. Univ Ricardo Palma)¿Qué te ofrecemos? Salario S/1800 Contrato en planilla desde el primer día con todos los beneficios de ley (CTS, gratificaciones, asignación familiar, Essalud, Vacaciones). Ser parte de nuestras olimpiadas, ferias de salud, fiestas de fin de año, entre otras actividades. Únete a nosotros y sé parte de una experiencia única en el mundo del entretenimiento. Si te interesa esta oportunidad, envía tu solicitud en esta publicación y nos comunicaremos contigo ¡No esperes más para unirte a nuestro equipo!",,https://pe.linkedin.com/company/gladcon,GLADCON GROUP,https://media.licdn.com/dms/image/v2/C4E0BAQEcc9r3aCc99w/company-logo_200_200/company-logo_200_200/0/1630625791064?e=2147483647&v=beta&t=TeY3_abfqrUPCKsvikwu-a4nD6xEzThQkhKxfXJKG-U,,,,,,Somos un grupo corporativo líder en el sector de juego y entretenimiento con 25 salas tragamonedas y casinos en más de 11 provincias de Perú. Nuestra fortaleza radica en los más de 30 años de experiencia en el rubro. Buscamos la mejora continua y la potenciamos en nuestros talentos.,https://pe.linkedin.com/jobs/view/supervisor-a-de-restaurante-at-gladcon-group-4506133015,2027-03-27,
-Asesor comercial B2B,Full-time,,,"San Isidro, Perú",Administration & Operations,2026-12-23,2027-03-27,"¿Te gusta conversar, prospectar y cerrar oportunidades? Senticorp busca asesores comerciales para su equipo de ventas corporativas, y puedes trabajar desde casa.📌¿Qué harás? Prospectar empresas formales y ubicar a los decisores. Hacer llamadas para presentar nuestras soluciones. Agendar reuniones virtuales con potenciales clientes.✅Lo que buscamos Experiencia en llamadas en frío, prospección o ventas B 2 B (valoramos trabajo remoto). Buena comunicación y actitud positiva frente a los rechazos. Disciplina y orientación a resultados. Laptop o PC, internet cableado, cámara web y línea telefónica. Disponibilidad inmediata.🎁Lo que ofrecemos 100% remoto. Horario de 9: 00 a 18: 00 con una hora de refrigerio. Sueldo base de S/ 1500 + comisiones ilimitadas. Planilla MYPE. Capacitación inicial.",,https://pe.linkedin.com/company/senticorp,Senticorp,https://media.licdn.com/dms/image/v2/D4E0BAQE3BwDCNIJY8A/company-logo_200_200/company-logo_200_200/0/1691769175598/senticorp_logo?e=2147483647&v=beta&t=fSYD6tK-Z9rJNiTT13A-NbL0YZ1QL1NrcL5nG2uTrwM,,,,,,"Socio Comercial Estratégico de Experian Perú, líder global en Datos, Analítica y principal buró de crédito en el país. Ofrecemos soluciones integrales para la gestión de riesgos a través de Sentinel Sabio, nuestra avanzada plataforma que impulsa el desarrollo financiero de nuestros socios comerciales. Aquí están las características clave que promueven un crecimiento sólido en sus carteras:
-• Evaluación de Crédito basada en datos de hasta 24 meses atrás.
-• Score Crediticio predictivo para anticipar el comportamiento futuro de los clientes.
-• Plataforma de Reporte de Morosidad sin restricciones.
-• Herramientas de Cobranza eficaces mediante emails, PDFs y mensajes SMS, respaldados por nuestra experiencia.
-Nuestros clientes también disfrutan de opciones personalizadas.
-Para acceder a más detalles, haz click en el botón de más información.",https://pe.linkedin.com/jobs/view/asesor-comercial-b2b-at-senticorp-4505957036,2027-03-27,
+Ingreso a planilla desde el primer día.
+Seguro de Vida Ley.
+Convenios Corporativos.
+Beneficios aplicables de SGS.",https://jobs.smartrecruiters.com/SGS/744000169068288-key-account-manager-b2b-industria-mineria-?oga=true,,SGS,,Environmental Services,,,,,"SGS es una compañía multinacional de origen suizo, líder mundial en servicios de inspección, verificación, análisis y certificación de productos y servicios, con más de 2600 oficinas y laboratorios a nivel mundial. En el Perú, operamos en la mayoría de los sectores económicos como minería, agricultura y pesca formando parte de la cadena de valor de sus productos y servicios.",https://jobs.smartrecruiters.com/SGS/744000169068288-key-account-manager-b2b-industria-mineria-,,
